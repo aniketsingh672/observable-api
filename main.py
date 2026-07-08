@@ -8,7 +8,7 @@ from fastapi.responses import PlainTextResponse
 
 from prometheus_client import Counter, generate_latest, CONTENT_TYPE_LATEST
 
-EMAIL = "your_email@example.com"
+EMAIL = "23f2004445@ds.study.iitm.ac.in"
 
 app = FastAPI()
 
